@@ -22,7 +22,7 @@
 
 - 🎓 IT undergraduate at **Karpagam College of Engineering** (2025-2029), based in Thanjavur, Tamil Nadu
 - 💻 Passionate about **C++, DSA** and problem-solving
-- 🧩 **1,600+** coding problems solved across platforms
+- 🧩 **20000+** coding problems solved across platforms
 - ⚡ **100+** coding contests played
 - 🌐 Exploring full-stack development and software engineering
 - 🔬 Interested in academic research and building impactful solutions
